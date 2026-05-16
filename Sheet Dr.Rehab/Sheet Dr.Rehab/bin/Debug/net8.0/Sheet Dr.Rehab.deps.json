@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Sheet Dr.Rehab/1.0.0": {
+        "runtime": {
+          "Sheet Dr.Rehab.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Sheet Dr.Rehab/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
